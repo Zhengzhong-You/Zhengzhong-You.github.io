@@ -17,4 +17,4 @@ tags:
 
 To be submitted to *Operations Research*.
 
-- Website mirror: [PDF](/papers/kkt-atlas-preprint.pdf)
+- [arXiv version history](https://arxiv.org/abs/2611.32071)

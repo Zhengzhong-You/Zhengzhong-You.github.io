@@ -24,4 +24,4 @@ To be submitted to *Manufacturing & Service Operations Management*.
 
 Yida Xu, Baichuan Mo, and Zhengzhong Ricky You contributed equally.
 
-- Website mirror: [PDF](/papers/driver-surge-maps-preprint.pdf)
+- [arXiv version history](https://arxiv.org/abs/2611.32001) · [Local copy of v1 (PDF)](/papers/driver-surge-maps-preprint.pdf)

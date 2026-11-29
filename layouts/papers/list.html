@@ -22,6 +22,7 @@
       {{- if $venue -}}
         {{- " " -}}{{ if $prefix }}{{ $prefix }} {{ end }}<em>{{ $venue }}</em>{{ if and (not $prefix) (not .Params.conference) }}, {{ .Date.Format "2006" }}{{ end }}.
       {{- end }}
+      {{- with .Params.publisherPDF }} <a href="{{ . }}">Publisher PDF</a>{{ end }}
       {{- if .Params.paperPDF }} <a href="{{ .RelPermalink }}">Details</a>{{ end }}
     </p>
     {{- with .Params.recognition }}<p class="compact-cv-details">{{ . }}</p>{{ end }}
