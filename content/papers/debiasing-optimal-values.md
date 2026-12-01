@@ -1,5 +1,5 @@
 ---
-weight: 8
+weight: 9
 title: "Debiasing Optimal Values in Stochastic Programming by Averaging Solutions"
 date: 2026-10-23
 author:

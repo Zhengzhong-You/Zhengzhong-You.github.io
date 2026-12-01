@@ -1,6 +1,6 @@
 ---
 paperPDF: "https://arxiv.org/pdf/2611.32001"
-weight: 9
+weight: 7
 title: "Driver Surge Maps for Supply Rebalancing with Downstream Matching"
 date: 2026-10-23
 author:
@@ -14,13 +14,13 @@ coFirstAuthors:
   - "Yida Xu"
   - "Baichuan Mo"
   - "Zhengzhong Ricky You"
-journal: "Manufacturing & Service Operations Management (Planned Submission)"
+journal: "Manufacturing & Service Operations Management (Under Review)"
 submitted: true
 tags:
   - "supply rebalancing"
 ---
 
-To be submitted to *Manufacturing & Service Operations Management*.
+Under review at *Manufacturing & Service Operations Management*.
 
 Yida Xu, Baichuan Mo, and Zhengzhong Ricky You contributed equally.
 
