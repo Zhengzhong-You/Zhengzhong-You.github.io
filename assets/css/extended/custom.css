@@ -816,6 +816,13 @@ body {
     text-underline-offset: 3px;
 }
 
+.paper-list-file {
+    color: var(--secondary);
+    font-size: 0.82em;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
 .compact-cv-details {
     margin: 0.12rem 0 0;
     color: var(--secondary);

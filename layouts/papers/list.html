@@ -3,10 +3,13 @@
 
 <ol class="compact-cv-list">
   {{- range .RegularPages.ByWeight }}
+  {{- $title := .Title }}
   <li class="compact-cv-item">
     <div class="compact-cv-title">
       {{- if .Params.alphabeticalAuthors }}<sup title="Authors listed alphabetically by last name">‡</sup> {{ end -}}
-      <a href="{{ .Params.paperPDF | default .RelPermalink }}">{{ .Title }}</a>
+      <a href="{{ .RelPermalink }}">{{ $title }}</a>
+      {{- with .Params.paperPDF }} <span class="paper-list-file"><span aria-hidden="true">· </span><a href="{{ . }}" aria-label="PDF of {{ $title }}">PDF</a></span>{{ end }}
+      {{- with .Params.publisherPDF }} <span class="paper-list-file"><span aria-hidden="true">· </span><a href="{{ . }}" aria-label="Publisher PDF of {{ $title }}">Publisher PDF</a></span>{{ end }}
     </div>
     <p class="compact-cv-details">
       {{- partial "paper_authors.html" . -}}.
@@ -22,8 +25,6 @@
       {{- if $venue -}}
         {{- " " -}}{{ if $prefix }}{{ $prefix }} {{ end }}<em>{{ $venue }}</em>{{ if and (not $prefix) (not .Params.conference) }}, {{ .Date.Format "2006" }}{{ end }}.
       {{- end }}
-      {{- with .Params.publisherPDF }} <a href="{{ . }}">Publisher PDF</a>{{ end }}
-      {{- if .Params.paperPDF }} <a href="{{ .RelPermalink }}">Details</a>{{ end }}
     </p>
     {{- with .Params.recognition }}<p class="compact-cv-details">{{ . }}</p>{{ end }}
   </li>
