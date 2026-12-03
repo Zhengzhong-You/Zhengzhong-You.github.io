@@ -1,6 +1,6 @@
 ---
 weight: 9
-title: "Debiasing Optimal Values in Stochastic Programming by Averaging Solutions"
+title: "Simultaneous Bias and Variance Reduction for Optimality Gap Estimation via Subsampling"
 date: 2026-10-23
 author:
   - "Henry Lam"
@@ -17,3 +17,5 @@ tags:
 To be submitted to *Operations Research*.
 
 Authors are listed alphabetically by last name.
+
+[Manuscript page on GitHub](https://github.com/Zhengzhong-You/Zhengzhong-You.github.io/tree/main/manuscripts/optimality-gap-estimation)
