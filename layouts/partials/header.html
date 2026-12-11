@@ -129,7 +129,7 @@
             {{- $page_url:= $currentPage.Permalink | absLangURL }}
             {{- $is_active := or (eq $menu_item_url $page_url) (hasPrefix $page_url $menu_item_url) }}
             {{- $is_search := eq (site.GetPage .KeyName).Layout `search` }}
-            <li>
+            <li{{ with .Params.companion }} class="nav-link-pair"{{ end }}>
                 <a href="{{ .URL | absLangURL }}" title="{{ .Title | default .Name }} {{- cond $is_search (" (Alt + /)" | safeHTMLAttr) ("" | safeHTMLAttr ) }}"
                 {{- cond $is_search (" accesskey=/" | safeHTMLAttr) ("" | safeHTMLAttr ) }}
                 {{- if $is_active }} aria-current="{{ if eq $menu_item_url $page_url }}page{{ else }}location{{ end }}"{{ end }}
@@ -148,6 +148,9 @@
                     </svg>
                     {{- end }}
                 </a>
+                {{- with .Params.companion }}
+                <a href="{{ .url }}" target="_blank" rel="noopener noreferrer">{{ .name }}</a>
+                {{- end }}
             </li>
             {{- end }}
         </ul>
