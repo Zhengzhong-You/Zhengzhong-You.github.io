@@ -1,0 +1,10 @@
+# Each entry has a stable id, an ISO date (YYYY-MM-DD), a topic key,
+# and en/zh versions with a title and a Markdown body.
+topics:
+  life:
+    en: Everyday life
+    zh: 日常生活
+  research:
+    en: Research notes
+    zh: 研究手记
+entries: []

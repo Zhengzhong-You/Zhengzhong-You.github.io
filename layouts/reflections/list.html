@@ -1,0 +1,60 @@
+{{ define "main" }}
+{{ $english := site.GetPage "/reflections" }}
+{{ $chinese := site.GetPage "/reflections/zh" }}
+{{ $isChinese := eq .RelPermalink $chinese.RelPermalink }}
+{{ $lang := cond $isChinese "zh" "en" }}
+{{ $journal := site.Data.reflections }}
+<section class="reflections" lang="{{ cond $isChinese "zh-Hans" "en" }}" aria-labelledby="reflections-title">
+  <header class="reflections-header">
+    <h1 id="reflections-title">{{ .Title }}</h1>
+    <nav class="reflections-languages" aria-label="{{ cond $isChinese "语言" "Language" }}">
+      <a href="{{ $english.RelPermalink }}" lang="en" hreflang="en"{{ if not $isChinese }} aria-current="page"{{ end }}>English</a>
+      <a href="{{ $chinese.RelPermalink }}" lang="zh-Hans" hreflang="zh-Hans"{{ if $isChinese }} aria-current="page"{{ end }}>中文</a>
+    </nav>
+  </header>
+  <form class="reflections-topics" hidden>
+    <fieldset>
+      <legend class="reflections-sr">{{ cond $isChinese "筛选主题" "Filter by topic" }}</legend>
+      <label><input type="radio" name="topic" value="" checked><span>{{ cond $isChinese "全部" "All entries" }}</span></label>
+      {{ range $key, $topic := $journal.topics }}
+      <label><input type="radio" name="topic" value="{{ $key }}"><span>{{ index $topic $lang }}</span></label>
+      {{ end }}
+    </fieldset>
+  </form>
+  {{ $hasEntries := false }}
+  {{ range sort $journal.entries "date" "desc" }}
+    {{ $entry := . }}
+    {{ with index $entry $lang }}
+    {{ $hasEntries = true }}
+    <article class="reflection-entry" id="note-{{ $entry.id | anchorize }}" data-topic="{{ $entry.topic }}">
+      <div class="reflection-meta">
+        <time datetime="{{ time.Format "2006-01-02" $entry.date }}">{{ time.Format (cond $isChinese "2006年1月2日" "Jan 2, 2006") $entry.date }}</time>
+        {{ with index $journal.topics $entry.topic }}<span>{{ index . $lang }}</span>{{ end }}
+      </div>
+      <h2><a href="#note-{{ $entry.id | anchorize }}">{{ .title }}</a></h2>
+      <div class="reflection-body">{{ $.RenderString (dict "display" "block") .body }}</div>
+    </article>
+    {{ end }}
+  {{ end }}
+  <p class="reflections-empty" role="status"{{ if $hasEntries }} hidden{{ end }}>{{ cond $isChinese "还没有随笔。" "No entries yet." }}</p>
+</section>
+<script>
+  (() => {
+    const form = document.querySelector('.reflections-topics');
+    const entries = document.querySelectorAll('.reflection-entry');
+    const empty = document.querySelector('.reflections-empty');
+    function filterEntries() {
+      const topic = form.elements.topic.value;
+      let count = 0;
+      for (const entry of entries) {
+        entry.hidden = Boolean(topic && entry.dataset.topic !== topic);
+        if (!entry.hidden) count++;
+      }
+      empty.hidden = count > 0;
+    }
+    form.addEventListener('change', filterEntries);
+    form.hidden = false;
+    filterEntries();
+  })();
+</script>
+{{ end }}

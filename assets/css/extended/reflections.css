@@ -1,0 +1,101 @@
+.reflections {
+    max-width: 46rem;
+    margin: 1.5rem auto 4rem;
+}
+
+.reflections [hidden] {
+    display: none;
+}
+
+.reflections-header,
+.reflections-languages,
+.reflections-topics fieldset,
+.reflection-meta {
+    display: flex;
+    align-items: baseline;
+    flex-wrap: wrap;
+}
+
+.reflections-header {
+    justify-content: space-between;
+    gap: 0.75rem 2rem;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.reflections-header h1 {
+    font-size: clamp(2rem, 4vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -0.025em;
+}
+
+.reflections-languages {
+    gap: 1rem;
+    font-size: 0.95rem;
+}
+
+.reflections-languages [aria-current],
+.reflections-languages a:hover,
+.reflections-topics input:checked + span,
+.reflection-entry h2 a:hover,
+.reflection-body a {
+    text-decoration: underline;
+    text-underline-offset: 0.24em;
+}
+
+.reflections-topics fieldset {
+    border: 0;
+    margin: 0;
+    padding: 0.75rem 0;
+    gap: 0.25rem 1.25rem;
+}
+
+.reflections-topics label {
+    position: relative;
+    cursor: pointer;
+    font-size: 0.97rem;
+    line-height: 2;
+}
+
+.reflections-sr,
+.reflections-topics input {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+}
+
+.reflections-topics input:focus-visible + span {
+    outline: 2px solid currentColor;
+    outline-offset: 4px;
+}
+
+.reflection-entry {
+    padding: 1.5rem 0;
+    border-bottom: 1px solid var(--tertiary);
+    scroll-margin-top: 1rem;
+}
+
+.reflection-meta {
+    gap: 0.8rem;
+    color: var(--secondary);
+    font-size: 0.9rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.reflection-entry h2 {
+    margin: 0.4rem 0 0.7rem;
+    font-size: 1.45rem;
+    line-height: 1.3;
+}
+
+.reflection-body {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.reflection-body > * + * { margin-top: 0.8em; }
+.reflection-body :is(ul, ol) { padding-inline-start: 1.4em; }
+.reflections-empty { margin: 2rem 0; color: var(--secondary); }

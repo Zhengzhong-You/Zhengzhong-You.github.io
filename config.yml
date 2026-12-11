@@ -24,6 +24,9 @@ menu:
     - name: News
       url: news/
       weight: 5
+    - name: Reflections
+      url: reflections/
+      weight: 6
 
 params:
   description: "Personal website of Zhengzhong Ricky You, an operations research researcher working on exact and learning-augmented optimization for routing, scheduling, and inventory systems."
@@ -76,6 +79,8 @@ params:
         url: talks/
       - name: News
         url: news/
+      - name: Reflections
+        url: reflections/
       - name: RouteOpt
         url: https://github.com/Zhengzhong-You/RouteOpt
 
