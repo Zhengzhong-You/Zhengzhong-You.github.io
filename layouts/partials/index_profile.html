@@ -60,7 +60,6 @@ another pet.</p>
                 {{- $buttonUrl := trim .url " " }}
                 {{- $is_cv := eq (strings.TrimSuffix "/" $buttonUrl) "cv.pdf" }}
                 {{- $is_external := gt (len (findRE "://" $buttonUrl)) 0 }}
-                {{- with .companion }}<span class="nav-link-pair">{{ end }}
                 <a class="button" href="{{ $buttonUrl }}" title="{{ .name }}"
                     {{- if or $is_cv $is_external }} target="_blank" rel="noopener noreferrer"{{- end }}>
                     <span class="button-inner">
@@ -75,10 +74,6 @@ another pet.</p>
                         {{- end }}
                     </span>
                 </a>
-                {{- with .companion }}
-                <a class="button" href="{{ .url }}" target="_blank" rel="noopener noreferrer"><span class="button-inner">{{ .name }}</span></a>
-                </span>
-                {{- end }}
                 {{- end }}
             </div>
             {{- end }}
