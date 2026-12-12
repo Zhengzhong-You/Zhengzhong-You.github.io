@@ -1,6 +1,6 @@
 ---
 paperPDF: "/papers/routing-foundation-models-umfm-2026.pdf"
-weight: 14
+weight: 15
 title: "Towards Routing Foundation Models for Commercial Vehicles"
 date: 2026-09-20
 conference: true

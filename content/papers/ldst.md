@@ -1,6 +1,6 @@
 ---
 paperPDF: "https://arxiv.org/pdf/2611.00621"
-weight: 12
+weight: 13
 title: "Log-Driven Semantic Tuning for Mixed Integer Programming Solvers"
 date: 2026-10-30
 author:

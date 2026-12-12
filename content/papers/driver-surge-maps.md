@@ -1,6 +1,6 @@
 ---
 paperPDF: "https://arxiv.org/pdf/2611.32001"
-weight: 7
+weight: 8
 title: "Driver Surge Maps for Supply Rebalancing with Downstream Matching"
 date: 2026-10-23
 author:

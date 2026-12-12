@@ -1,5 +1,5 @@
 ---
-weight: 9
+weight: 10
 title: "Simultaneous Bias and Variance Reduction for Optimality Gap Estimation via Subsampling"
 date: 2026-10-23
 author:

@@ -1,6 +1,6 @@
 ---
 paperPDF: "https://arxiv.org/pdf/2610.41403"
-weight: 10
+weight: 11
 title: "A Dual-Guided Column-Generation-Based Matheuristic for Integrated Railroad Blocking"
 date: 2026-10-30
 author:
