@@ -233,6 +233,13 @@ body {
     font-size: 0.88rem;
 }
 
+.profile-home-extra .recommenders-note + ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 9.5rem), 1fr));
+    max-width: 40rem;
+    gap: 0.25rem 1.5rem;
+}
+
 .profile-photo-stack {
     display: flex;
     width: 216px;
