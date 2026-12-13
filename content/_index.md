@@ -27,10 +27,12 @@ I am interested in collaborating on problems at the intersection of exact optimi
 - [Changhyun Kwon](https://www.chkwon.net/)
 - [Baichuan Mo](https://www.tsinghuamos.com/en/team/baichuan_mo.html)
 - [Huajie Qian](https://www.columbia.edu/~hq2157/)
+- [Xinwu Qian](https://profiles.rice.edu/faculty/xinwu-qian)
 - [Zuo-Jun (Max) Shen](https://zj-maxshen.github.io/)
 - [Bo Tang](https://botang.org/)
 - [Xinshang Wang](https://www.columbia.edu/~xw2230/)
 - [Wotao Yin](https://wotaoyin.mathopt.com/)
+- [Xuesong Zhou](https://search.asu.edu/profile/2182101)
 
 ## Contact
 
