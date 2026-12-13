@@ -14,6 +14,6 @@ Selected participant in the 2026 MIT-UF-NEU Joint Summer Research Camp.
 
 Research focus: large-scale inventory placement under demand uncertainty.
 
-Mentor: [Baichuan Mo](https://www.mit.edu/~baichuan/)
+Mentor: [Baichuan Mo](https://www.tsinghuamos.com/en/team/baichuan_mo.html)
 
 - Program PDF: [MIT-UF-NEU 2026 Joint Summer Research Camp](/news/mit-uf-neu-2026-joint-summer-research-camp.pdf)
