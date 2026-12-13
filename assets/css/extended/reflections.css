@@ -102,3 +102,74 @@
 .reflection-body > * + * { margin-top: 0.8em; }
 .reflection-body :is(ul, ol) { padding-inline-start: 1.4em; }
 .reflections-empty { margin: 2rem 0; color: var(--secondary); }
+
+.reflection-essay {
+    max-width: 42rem;
+    margin: 1rem auto 4rem;
+    font-size: clamp(1.125rem, 1rem + 0.35vw, 1.25rem);
+}
+
+.reflection-essay header,
+.reflection-essay .listening,
+.reflection-essay figcaption,
+.essay-sources {
+    color: #535961;
+    font: 0.91rem/1.6 system-ui, sans-serif;
+}
+
+.reflection-essay h1 {
+    margin: 1.5rem 0 0.45rem;
+    font-family: "Times New Roman", Times, serif;
+    font-size: clamp(2.8rem, 6vw, 3.7rem);
+    line-height: 1.05;
+    letter-spacing: -0.035em;
+}
+
+.reflection-essay h2 {
+    margin: 2.2em 0 0.65em;
+    font-size: clamp(1.55rem, 4vw, 1.95rem);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+}
+
+.reflection-essay a { color: #205568; }
+.reflection-essay a:hover { text-decoration: underline; }
+.reflection-essay .reflection-body { line-height: 1.62; }
+.reflection-essay p { text-wrap: pretty; }
+.reflection-essay strong { color: #193f4c; }
+.reflection-essay .listening {
+    margin: 0.55rem 0 1.65rem;
+    padding-bottom: 1.45rem;
+    border-bottom: 1px solid var(--border);
+}
+
+.reflection-essay blockquote {
+    margin: 1.25em 0;
+    border-left: 2px solid #8ba8ad;
+    padding-left: 1.1em;
+}
+
+.reflection-essay figure { margin: 2rem 0; }
+.reflection-essay figure img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.reflection-essay figcaption { margin-top: 0.65rem; font-size: 0.85rem; }
+.reflection-essay .listening a,
+.reflection-essay figcaption a,
+.essay-sources a { display: inline-block; }
+
+.essay-sources {
+    margin-top: 3rem;
+    padding-top: 1.5rem;
+    border-top: 1px solid var(--border);
+}
+
+.essay-sources h2 { margin: 0; font: bold 1.45rem "Times New Roman", serif; }
+.essay-sources dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 1.4rem; }
+.essay-sources dt { font-weight: 600; }
+.essay-sources dd { margin: 0; }
+.essay-sources a { margin-right: 0.45rem; }
+.essay-sources p { font-size: 0.85rem; }
+
+@media (max-width: 650px) {
+    .essay-sources dl { display: block; }
+    .essay-sources dt { margin-top: 0.8rem; }
+}

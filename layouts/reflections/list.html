@@ -13,8 +13,13 @@
       {{ end }}
     </fieldset>
   </form>
+  {{ $entries := $journal.entries }}
+  {{ range .RegularPages }}
+    {{ $preview := dict "title" .Title "body" .Description "url" .RelPermalink }}
+    {{ $entries = $entries | append (dict "id" .File.ContentBaseName "date" (.Date.Format "2006-01-02") "topic" .Params.topic "en" $preview) }}
+  {{ end }}
   {{ $hasEntries := false }}
-  {{ range sort $journal.entries "date" "desc" }}
+  {{ range sort $entries "date" "desc" }}
     {{ $entry := . }}
     {{ with $entry.en }}
     {{ $hasEntries = true }}
@@ -23,7 +28,7 @@
         <time datetime="{{ time.Format "2006-01-02" $entry.date }}">{{ time.Format "Jan 2, 2006" $entry.date }}</time>
         {{ with index $journal.topics $entry.topic }}<span>{{ .en }}</span>{{ end }}
       </div>
-      <h2><a href="#note-{{ $entry.id | anchorize }}">{{ .title }}</a></h2>
+      <h2><a href="{{ .url | default (printf "#note-%s" ($entry.id | anchorize)) }}">{{ .title }}{{ with .url }}<span aria-hidden="true"> →</span>{{ end }}</a></h2>
       <div class="reflection-body">{{ $.RenderString (dict "display" "block") .body }}</div>
     </article>
     {{ end }}
