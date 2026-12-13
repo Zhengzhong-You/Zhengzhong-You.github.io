@@ -104,7 +104,7 @@
 .reflections-empty { margin: 2rem 0; color: var(--secondary); }
 
 .reflection-essay {
-    max-width: 42rem;
+    max-width: 49rem;
     margin: 1rem auto 4rem;
     font-size: clamp(1.125rem, 1rem + 0.35vw, 1.25rem);
 }
@@ -152,6 +152,34 @@
 .reflection-essay figure { margin: 2rem 0; }
 .reflection-essay figure img { width: 100%; height: auto; display: block; cursor: zoom-in; }
 .reflection-essay figcaption { margin-top: 0.65rem; font-size: 0.85rem; }
+.reflection-essay .rally-portrait {
+    float: right;
+    width: 27%;
+    margin: 0.35rem 0 1rem 1.75rem;
+    text-align: center;
+}
+
+/* Display the portrait at the top of the original poster. Its link opens the complete artwork. */
+.rally-portrait > a {
+    display: block;
+    aspect-ratio: 1.04;
+    overflow: hidden;
+}
+
+.reflection-essay .rally-portrait img {
+    width: 259%;
+    max-width: none;
+    transform: translate(-29.7%, -0.54%);
+}
+
+.reflection-essay .photo-pair {
+    display: grid;
+    grid-template-columns: var(--first, 1fr) 1fr;
+    gap: 0.75rem;
+}
+
+.reflection-essay .photo-pair > a { min-width: 0; }
+
 .reflection-essay .listening a,
 .reflection-essay figcaption a,
 .essay-sources a { display: inline-block; }
@@ -170,6 +198,12 @@
 .essay-sources p { font-size: 0.85rem; }
 
 @media (max-width: 650px) {
+    .reflection-essay .rally-portrait {
+        float: none;
+        width: min(60%, 13rem);
+        margin: 0 auto 1.5rem;
+    }
+    .reflection-essay .photo-pair { grid-template-columns: 1fr; }
     .essay-sources dl { display: block; }
     .essay-sources dt { margin-top: 0.8rem; }
 }
