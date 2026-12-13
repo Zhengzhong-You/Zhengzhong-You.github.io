@@ -15,7 +15,7 @@
   </form>
   {{ $entries := $journal.entries }}
   {{ range .RegularPages }}
-    {{ $preview := dict "title" .Title "body" .Description "url" .RelPermalink }}
+    {{ $preview := dict "title" .Title "url" .RelPermalink }}
     {{ $entries = $entries | append (dict "id" .File.ContentBaseName "date" (.Date.Format "2006-01-02") "topic" .Params.topic "en" $preview) }}
   {{ end }}
   {{ $hasEntries := false }}
@@ -29,7 +29,7 @@
         {{ with index $journal.topics $entry.topic }}<span>{{ .en }}</span>{{ end }}
       </div>
       <h2><a href="{{ .url | default (printf "#note-%s" ($entry.id | anchorize)) }}">{{ .title }}{{ with .url }}<span aria-hidden="true"> →</span>{{ end }}</a></h2>
-      <div class="reflection-body">{{ $.RenderString (dict "display" "block") .body }}</div>
+      {{ with .body }}<div class="reflection-body">{{ $.RenderString (dict "display" "block") . }}</div>{{ end }}
     </article>
     {{ end }}
   {{ end }}
