@@ -151,6 +151,7 @@
 
 .reflection-essay figure { margin: 2rem 0; }
 .reflection-essay figure img { width: 100%; height: auto; display: block; cursor: zoom-in; }
+.reflection-essay figure video { display: block; width: 100%; height: auto; min-width: 0; background: #111; }
 .reflection-essay figcaption { margin-top: 0.65rem; font-size: 0.85rem; }
 .reflection-essay .rally-portrait {
     float: right;
