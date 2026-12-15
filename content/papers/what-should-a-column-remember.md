@@ -1,4 +1,5 @@
 ---
+paperPDF: "https://arxiv.org/pdf/2612.19839"
 weight: 6
 title: "What Should a Column Remember? An Anatomy of the ng-Route Relaxation"
 date: 2026-12-11
