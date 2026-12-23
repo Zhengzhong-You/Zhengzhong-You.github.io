@@ -28,9 +28,9 @@ What a luxury, to have worries like those.
 I’ve been meaning to thank the people who gave me that chance. And whoever was looking out for me up there, too. I needed a hand just then, and I got one.
 
 <figure>
-  <div class="photo-pair" style="--first: 1.331fr">
+  <div class="photo-pair" style="--first: 2.366fr">
     <a href="platform.webp" target="_blank" rel="noopener noreferrer"><img src="platform.webp" width="1670" height="941" loading="lazy" alt="A bicycle and a lone commuter on a palm-lined train platform."></a>
-    <a href="golden-gate.webp" target="_blank" rel="noopener noreferrer"><img src="golden-gate.webp" width="1448" height="1086" loading="lazy" alt="Looking out at the Golden Gate Bridge as its towers disappear into the fog."></a>
+    <a href="blue-cap.webp" target="_blank" rel="noopener noreferrer"><img src="blue-cap.webp" width="1086" height="1448" loading="lazy" alt="A self-portrait in a blue baseball cap and white T-shirt."></a>
   </div>
 </figure>
 
