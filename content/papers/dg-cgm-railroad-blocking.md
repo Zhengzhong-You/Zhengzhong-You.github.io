@@ -1,6 +1,6 @@
 ---
 paperPDF: "https://arxiv.org/pdf/2610.41403"
-weight: 11
+weight: 10
 title: "A Dual-Guided Column-Generation-Based Matheuristic for Integrated Railroad Blocking"
 date: 2026-10-30
 author:
@@ -10,13 +10,13 @@ author:
 coFirstAuthors:
   - "Yida Xu"
   - "Zhengzhong Ricky You"
-journal: "Transportation Science (Planned Submission)"
+journal: "Transportation Science (Under Review)"
 recognition: "Third Prize, 2026 INFORMS RAS Problem Solving Competition."
 submitted: true
 summary: "A dual-guided column-generation-based matheuristic for integrated railroad blocking, coordinating block design, blocking sequences, and block routing."
 ---
 
-To be submitted to *Transportation Science*.
+Under review at *Transportation Science*.
 
 The team received Third Prize in the 2026 INFORMS Railway Applications Section (RAS) Problem Solving Competition.
 
